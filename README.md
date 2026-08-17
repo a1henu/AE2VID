@@ -41,7 +41,7 @@ pretrained/flownet.pkl
 
 ## Datasets
 
-Training datasets are available at [Google Drive](https://drive.google.com/drive/folders/1-byJS0VPAWF0wF1o4Vmh3w_NcSS14TGV?usp=share_link).
+Training datasets are available at [Hugging Face](https://huggingface.co/datasets/A1heNu/ApEvid).
 
 AMED are available at [Google Drive](https://drive.google.com/drive/folders/1P2yCVDu1kIyYgIAQ8gaXHuHpEjE6hAoy?usp=share_link).
 
